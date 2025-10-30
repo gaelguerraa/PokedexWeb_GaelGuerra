@@ -16,10 +16,10 @@
     <body>
         <h1>Introduce el nombre de un Pokemon!</h1>
         <form action="Pokedex" method="POST">
-            <input name="nombre" type="text"/>Nombre
-            <input name="numero" type="text"/>Numero
-            <input name="tipo" type="text"/>Tipo
-            <input name="urlImagen" type="text"/>Imagen
+            Nombre:<input name="nombre" type="text"/>
+            Numero:<input name="numero" type="text"/>
+            Tipo:<input name="tipo" type="text"/>
+            Url Imagen:<input name="urlImagen" type="text"/>
             <input name="añadir" type="submit"/>
         </form>
         <c:if test="${error != null}">
